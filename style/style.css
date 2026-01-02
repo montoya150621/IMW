@@ -1,0 +1,152 @@
+:root {
+    --blanco: #fff;
+    --oscuro: #212121;
+    --gris: #757575;
+    --fuenteP: "Google Sans Flex", sans-serif;
+    --fuenteSecciones: "Krub", sans-serif;
+}
+html {
+    font-size: 62.5%;
+    box-sizing: border-box; /* Hack para Box Model */
+}
+* {
+    padding: 0;
+    margin: 0;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+body {
+    font-size: 16px;
+}
+.header {
+    height: 11rem;
+}
+.navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 5rem;
+    margin-bottom: 1rem;
+}
+.navegacion img {
+    width: 10rem;
+}
+.navegacion svg {
+}
+.navegacion img, .navegacion svg {
+    cursor: pointer;
+}
+
+.sombra {
+    -webkit-box-shadow: 5px 5px 15px 5px #000000; 
+    box-shadow: 5px 5px 15px 5px #000000;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+/*          Main          */
+.contenedorNosotros {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h2 {
+    text-transform: uppercase;
+    text-align: center;
+    font-family: var(--fuenteP);
+    font-weight: bold;
+}
+.contenidoNosotros {
+    padding: 10px;
+    margin-bottom: 1rem;
+}
+.contenedorNosotros p {
+    margin-bottom: .5rem;
+}
+
+.contenedorServicio {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.servicioTitulo {
+    font-family: var(--fuenteP);
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+    padding-bottom: 1rem;
+}
+.servicio {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    column-gap: 1rem;
+    justify-items: center;
+    align-items: center;
+}
+.imgServicio img {
+    width: 100%;
+    border-radius: 8px;
+}
+.servicioContenido {
+    font-size: 14px;
+    text-align: center;
+}
+.p-otrosServicios {
+    display: grid;
+    grid-template-columns: 10% 90%;
+    justify-items: center;
+    align-items: center;
+    row-gap: .6rem;
+    padding-right: 1rem;
+}
+.p-otrosServicios p {
+    font-size: 14px;
+    text-align: center;
+}
+li{
+    margin-bottom: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contenedorClientes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 1rem;
+}
+.contenedorImgClientes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    row-gap: 3rem;
+}
+.contenedorImgClientes img{
+    width: 80%;
+}
+.contenedorImgClientes-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    row-gap: 3rem;
+    margin-top: 1rem;
+}
+.contenedorImgClientes-2 img {
+    width: 45%;
+}
